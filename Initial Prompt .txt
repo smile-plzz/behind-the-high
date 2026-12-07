@@ -1,0 +1,750 @@
+# **Bangladesh Drug Culture Investigation**
+
+Research programme · Version 1.0 · 5 December 2026
+
+Investigative
+
+Urban Bangladesh
+
+Deep research
+
+Drug-first
+
+## **1. Research mandate**
+
+**Working title:** *Behind the High: An Investigation into Drug Culture, Youth Vulnerability and the Urban Drug Economy in Bangladesh.*
+
+**Primary objective**
+
+Investigate how drug culture operates in urban Bangladesh, how people enter and remain in drug-use environments, how drug markets interact with everyday social and economic life, and what institutional or social conditions allow these environments to persist.
+
+Betting and gambling will be investigated as a secondary dimension: specifically, whether gambling participation, financial losses, debt and shared social networks intersect with drug use.
+
+### **Scope**
+
+| Dimension            | Research boundary                                                                               |
+| -------------------- | ----------------------------------------------------------------------------------------------- |
+| Primary geography    | Dhaka metropolitan area                                                                         |
+| Secondary geography  | Chattogram, Rajshahi, Sylhet, Khulna                                                            |
+| Population           | Adolescents, young adults and adults                                                            |
+| Primary substances   | Yaba, cannabis                                                                                  |
+| Secondary substances | Heroin, crystal meth, codeine, sedatives, alcohol and emerging substances                       |
+| Social environments  | Universities, colleges, neighbourhoods, workplaces, informal settlements and online communities |
+| Related activities   | Betting, gambling, debt, informal economies and criminal exploitation                           |
+
+**Important geographical distinction:** Dhaka should be the main investigation site, not a proxy for the entire country. Other cities should be comparative cases, with different sampling and source limitations explicitly documented.
+
+## **2. Initial research baseline**
+
+There are three important starting points.
+
+**National drug-use estimation study**
+
+# **Approximately 8.3 million**
+
+Estimated people using illicit drugs nationally
+
+- Estimated prevalence: 4.88%.
+- Cannabis: approximately 3.58% population prevalence.
+- Methamphetamine/yaba: approximately 1.35%.
+- Survey covered 13 districts and 26 upazilas across eight divisions.
+- Included 5,351 general-population respondents and 3,468 identified drug users for associated-factor interviews.
+
+Source: DNC/Bangladesh Medical University/RMCL nationwide study. National estimates must not be presented as Dhaka-specific prevalence.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com\&sz=32)
+
+Oracle Cloud+1
+
+
+
+**Dhaka drug-trafficking research, 2026**
+
+# **1,016**
+
+Survey participants involved in drug selling
+
+The peer-reviewed PLOS ONE study published on 10 August 2026 examines the sociodemographic characteristics of people involved in drug selling in Dhaka.
+
+It raises important questions about:
+
+- Children and vulnerable young people.
+- Economic insecurity and coercion.
+- Gender and living conditions.
+- Overlapping substance markets.
+
+**Methodological limitation:** purposive and snowball sampling of sellers. These findings cannot establish the prevalence of drug use or trafficking across Dhaka's population.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://journals.plos.org\&sz=32)
+
+PLOS One
+
+
+
+**Betting and substance-use research**
+
+# **37 students**
+
+Sample in a 2024 Rajshahi university study
+
+The study identifies a possible intersection between online betting, financial losses, psychological distress and drug addiction.
+
+This is a research lead, not evidence of a general causal relationship. Its small, purposive sample requires independent verification.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://vu.edu.bd\&sz=32)
+
+vu.edu.bd+1
+
+
+
+These three sources establish a useful foundation, but the project must go considerably beyond them.
+
+## **3. Agent architecture and responsibilities**
+
+I recommend nine specialized research agents, one lead agent and one independent auditor.
+
+The agents should work independently, use a shared evidence database, and submit structured findings rather than lengthy unstructured essays.
+
+## **Lead Investigative Agent**
+
+Research director · Scope · Coordination · Hypothesis management
+
+Delegates research tasks
+
+A1
+
+**Drug Landscape**
+
+Substances, consumption trends, availability and historical changes
+
+A2
+
+**Youth & Demographics**
+
+Age, gender, socioeconomic position and early exposure
+
+A3
+
+**Social Entry Pathways**
+
+Peer groups, family, education and normalization
+
+A4
+
+**Urban Drug Economy**
+
+Distribution structures, exploitation and informal markets
+
+A5
+
+**Yaba Deep Dive**
+
+Methamphetamine culture, patterns of use and dependency
+
+A6
+
+**Cannabis Deep Dive**
+
+Weed culture, perceptions, use patterns and normalization
+
+A7
+
+**Betting Intersection**
+
+Gambling, financial stress, shared networks and co-use
+
+A8
+
+**Institutions & Treatment**
+
+Law enforcement, healthcare, rehabilitation and prevention
+
+A9
+
+**Media & Public Narratives**
+
+Investigative reporting, stigma, public perception and misinformation
+
+Independent evidence review
+
+## **A10 · Evidence Auditor**
+
+Source verification · Contradiction detection · Bias assessment · Citation integrity
+
+**Lead Agent: Final Synthesis**
+
+Produces the consolidated investigative report and supporting datasets
+
+### **Individual agent assignments**
+
+| Agent | Main questions                                           | Expected output                     |
+| ----- | -------------------------------------------------------- | ----------------------------------- |
+| A1    | What substances are used, and how are patterns changing? | Drug landscape report               |
+| A2    | Who is affected, and at what ages does exposure begin?   | Demographic profiles                |
+| A3    | How do people first encounter drugs?                     | Entry-pathway models                |
+| A4    | How do urban drug economies function?                    | Institutional and economic analysis |
+| A5    | What makes yaba distinct?                                | Yaba case study                     |
+| A6    | How does cannabis culture differ?                        | Cannabis case study                 |
+| A7    | Where does betting overlap with substance use?           | Correlation assessment              |
+| A8    | What happens when users seek help?                       | Treatment and policy assessment     |
+| A9    | How is drug culture represented publicly?                | Media narrative analysis            |
+| A10   | Which conclusions are actually supported?                | Evidence audit                      |
+
+### **Agent execution rules**
+
+Every agent must:
+
+1. Search academic and institutional literature before relying on journalism.
+2. Search in both English and Bangla.
+3. Record the original publication date and the date of the underlying data.
+4. Extract actual findings, not just abstracts.
+5. Distinguish user populations from dealer populations.
+6. Identify research limitations.
+7. Cite every factual assertion.
+8. Identify contradictions with other agents' findings.
+9. Never invent demographic statistics or extrapolate small samples to entire cities.
+10. Protect sources and vulnerable individuals.
+
+The urban drug-economy agent can examine public institutional reporting and published research into distribution structures, but must not collect operational instructions, live supplier contacts, transaction methods or actionable trafficking locations.
+
+## **4. Research methodology**
+
+This project should use a mixed-method investigative framework.
+
+**Research method 1 — Secondary research**
+
+First priority
+
+- Academic literature review.
+- Government reports and statistics.
+- UN and international institutional reports.
+- Court judgments and publicly documented cases.
+- Investigative journalism.
+- Historical policy and enforcement records.
+
+**Research method 2 — Quantitative analysis**
+
+- Substance prevalence and demographics.
+- Age of initiation.
+- Gender and socioeconomic differences.
+- Treatment and rehabilitation access.
+- Betting participation and financial distress.
+- Drug-use and gambling co-occurrence, where data permit.
+
+**Research method 3 — Qualitative analysis**
+
+- First-person accounts.
+- Published interviews.
+- Rehabilitation experiences.
+- Family experiences.
+- Healthcare and social-worker perspectives.
+- Community-level observations.
+
+**Research method 4 — Comparative analysis**
+
+- Dhaka versus other major cities.
+- Yaba versus cannabis.
+- Recreational use versus dependency.
+- Users versus people involved in distribution.
+- Urban youth versus other age groups.
+
+### **The most important investigative model: pathways into drug culture**
+
+The research should build a model that traces the transition from initial exposure to possible dependency or exploitation.
+
+**Social and personal circumstances**
+
+Family, economic pressure, isolation, curiosity
+
+**Initial exposure**
+
+Friends, acquaintances, social environments
+
+**Repeated participation**
+
+Social acceptance, availability, habit formation
+
+**Possible escalation**
+
+Problematic consumption, dependence, financial pressure
+
+**Potential consequences**
+
+Education, work, family, health and exploitation
+
+This is a hypothesis framework, not a universal progression. People may enter, exit or experience these stages in different orders.
+
+The agents must also investigate protective factors: supportive families, alternative social networks, employment, education, treatment and early intervention.
+
+### **Betting as a secondary pathway**
+
+The betting agent should investigate the following hypotheses:
+
+| Hypothesis                                           | Evidence required                                |
+| ---------------------------------------------------- | ------------------------------------------------ |
+| Betting and drug use share social networks           | Matched survey or interview evidence             |
+| Gambling losses increase substance use               | Temporal evidence and financial histories        |
+| Stimulant use and gambling co-occur                  | Individual-level substance-use and gambling data |
+| Betting debt increases vulnerability to exploitation | Documented case studies                          |
+| Online betting promotes drug-related networks        | Verified communications or credible testimony    |
+
+A correlation should only be reported when there is a defined population, measurable variables and appropriate analysis. A causal claim requires substantially stronger evidence.
+
+## **5. Source strategy and research library**
+
+The source library will be the foundation of the entire investigation. Agents should not work from search snippets alone.
+
+### **Tier 1 — Government and institutional sources**
+
+[image](https://www.google.com/s2/favicons?domain=https://dnc.gov.bd\&sz=32)
+
+**Department of Narcotics Control (DNC)**
+
+National estimates, annual reports, seizures, treatment and enforcement data.
+
+[Official website](https://dnc.gov.bd/?utm_source=chatgpt.com)
+
+[image](https://www.google.com/s2/favicons?domain=https://www.bmu.ac.bd\&sz=32)
+
+**Bangladesh Medical University**
+
+Public-health studies, substance-use research and medical evidence.
+
+[Official website](https://www.bmu.ac.bd/?utm_source=chatgpt.com)
+
+[image](https://www.google.com/s2/favicons?domain=https://www.unodc.org\&sz=32)
+
+**United Nations Office on Drugs and Crime**
+
+Regional drug markets, synthetic drugs, trafficking trends and treatment policy.
+
+[UNODC](https://www.unodc.org/?utm_source=chatgpt.com)
+
+[image](https://www.google.com/s2/favicons?domain=https://www.incb.org\&sz=32)
+
+**International Narcotics Control Board**
+
+International drug-control reporting and country-level information.
+
+[INCB](https://www.incb.org/?utm_source=chatgpt.com)
+
+[image](https://www.google.com/s2/favicons?domain=https://bbs.gov.bd\&sz=32)
+
+**Bangladesh Bureau of Statistics**
+
+Population, youth, education, employment and household indicators.
+
+[BBS](https://bbs.gov.bd/?utm_source=chatgpt.com)
+
+[image](https://www.google.com/s2/favicons?domain=https://police.gov.bd\&sz=32)
+
+**Bangladesh Police**
+
+Publicly documented crime statistics, institutional responses and policy.
+
+[Bangladesh Police](https://police.gov.bd/?utm_source=chatgpt.com)
+
+### **Tier 2 — Academic research**
+
+Prioritize:
+
+- PubMed and PubMed Central.
+- Google Scholar.
+- Crossref.
+- Semantic Scholar.
+- ResearchGate, as a discovery source rather than automatic evidence validation.
+- Bangladesh-based university repositories.
+- WHO publications on substance-use disorders.
+- Peer-reviewed regional studies from South and Southeast Asia.
+
+### **Tier 3 — Journalism and investigative material**
+
+Search and cross-reference:
+
+- The Daily Star.
+- Prothom Alo.
+- The Business Standard.
+- Dhaka Tribune.
+- New Age.
+- BBC Bangla.
+- Deutsche Welle Bangla.
+- UNB.
+
+Journalism is particularly useful for identifying cases, institutional failures, public controversies and leads for further verification. It should not substitute for prevalence research.
+
+### **Search vocabulary**
+
+Agents should use both English and Bangla search terms.
+
+| Research area      | English terms                                  | Bangla terms                    |
+| ------------------ | ---------------------------------------------- | ------------------------------- |
+| Yaba               | Methamphetamine, ATS, yaba dependence          | ইয়াবা, মাদকাসক্তি              |
+| Cannabis           | Cannabis, marijuana, ganja                     | গাঁজা                           |
+| Youth              | Drug initiation, adolescent substance use      | কিশোর মাদকাসক্তি                |
+| Distribution       | Drug economy, trafficking, exploitation        | মাদক ব্যবসা, মাদক পাচার         |
+| Betting            | Online gambling, sports betting, gambling harm | অনলাইন জুয়া, বাজি              |
+| Rehabilitation     | Treatment access, recovery, relapse            | মাদক নিরাময়, পুনর্বাসন         |
+| Social environment | Peer influence, family risk, stigma            | বন্ধুদের প্রভাব, পারিবারিক সংকট |
+
+## **6. Evidence database architecture**
+
+I recommend using a structured relational database rather than storing everything in documents.
+
+The initial database can be implemented in Notion, Airtable or PostgreSQL. Each research agent contributes records to the same structure.
+
+### **Core tables**
+
+| Table                | Purpose                                                        |
+| -------------------- | -------------------------------------------------------------- |
+| `sources`            | Original publications and source metadata                      |
+| `claims`             | Individual factual claims extracted from sources               |
+| `evidence`           | Supporting passages, statistics and page references            |
+| `studies`            | Research design, sample, geography and methodology             |
+| `demographics`       | Age, gender, education, employment and socioeconomic variables |
+| `substances`         | Drug categories and documented use patterns                    |
+| `locations`          | City-level and broad geographic comparisons                    |
+| `betting_indicators` | Gambling participation, debt and associated measures           |
+| `interviews`         | Anonymized qualitative research records                        |
+| `hypotheses`         | Research questions and testable propositions                   |
+| `contradictions`     | Conflicting claims and their resolution                        |
+| `agent_runs`         | Research assignments, execution dates and outputs              |
+
+### **Important source record fields**
+
+```
+
+{
+  "source_id": "SRC-0001",
+  "title": "Publication title",
+  "publisher": "Institution or journal",
+  "authors": [],
+  "publication_date": "2026-01-25",
+  "data_collection_period": "2025-02 to 2025-06",
+  "source_type": "government_research",
+  "geography": ["Bangladesh"],
+  "population": "General population and identified drug users",
+  "methodology": "Mixed methods",
+  "sample_size": 5351,
+  "language": "English",
+  "url": "Original source URL",
+  "access_date": "2026-12-05",
+  "reliability": "high",
+  "limitations": [],
+  "agent": "A1",
+  "review_status": "pending"
+}
+
+```
+
+### **Claim-level evidence records**
+
+This is especially important. A single report can contain both strong and weak claims.
+
+```
+
+{
+  "claim_id": "CLM-0001",
+  "source_id": "SRC-0001",
+  "claim": "Illustrative research claim",
+  "claim_type": "prevalence",
+  "population": "Study-defined population",
+  "geography": "Bangladesh",
+  "time_period": "2025",
+  "value": null,
+  "unit": null,
+  "page_reference": null,
+  "evidence_strength": "unreviewed",
+  "limitations": [],
+  "reviewer": null,
+  "status": "pending"
+}
+
+```
+
+### **Evidence classification**
+
+Use two separate classifications.
+
+**Source quality**
+
+- A: Official statistics, robust peer-reviewed research or systematic reviews.
+- B: Credible institutional reports and well-designed observational research.
+- C: Established journalism and limited-sample studies.
+- D: Unverified testimony, social-media claims and anecdotal reports.
+
+**Claim status**
+
+- Verified: Directly supported by credible evidence.
+- Corroborated: Independently supported by multiple sources.
+- Preliminary: Some evidence exists but is insufficient.
+- Disputed: Credible sources conflict.
+- Unsupported: No adequate evidence found.
+- Rejected: Evidence contradicts the claim.
+
+A high-quality source does not automatically make every claim within it reliable. The claim itself must be evaluated.
+
+### **Additional database safeguards**
+
+- Preserve original documents and publication URLs.
+- Record publication date separately from study dates.
+- Store quotations with page numbers.
+- Keep conflicting findings rather than overwriting them.
+- Record the sample denominator for every percentage.
+- Never combine prevalence estimates with seizure statistics.
+- Keep anonymous interview material separate from public source records.
+- Do not store identifiable details about vulnerable participants.
+
+## **7. Research hypotheses**
+
+The lead agent should maintain a hypothesis register. These are questions to test, not conclusions.
+
+| ID | Hypothesis                                                                     | Priority |
+| -- | ------------------------------------------------------------------------------ | -------- |
+| H1 | Drug exposure often begins through existing social relationships.              | High     |
+| H2 | Economic insecurity influences entry into some drug-related activities.        | High     |
+| H3 | Yaba and cannabis have different social-use patterns and demographic profiles. | High     |
+| H4 | Some young people experience multiple forms of exploitation.                   | High     |
+| H5 | Betting and substance use share certain risk factors and social environments.  | High     |
+| H6 | Financial losses from gambling can compound existing vulnerabilities.          | Medium   |
+| H7 | Treatment barriers and social stigma contribute to continued problematic use.  | High     |
+| H8 | Public narratives about drugs differ from the evidence about actual users.     | Medium   |
+
+For each hypothesis, the lead agent must record:
+
+- Evidence supporting it.
+- Evidence contradicting it.
+- What evidence is missing.
+- Alternative explanations.
+- Confidence in the conclusion.
+- What additional investigation would resolve uncertainty.
+
+## **8. Execution plan**
+
+I recommend six research phases, with explicit completion gates.
+
+1. **Phase 1 — Research discovery**
+
+   Week 1
+   - Collect foundational national and urban research.
+   - Identify existing datasets and reports.
+   - Build the source database.
+   - Establish the research vocabulary.
+   - Identify gaps in existing evidence.
+
+   **Deliverable:** Research inventory and annotated bibliography.
+2. **Phase 2 — Independent agent investigations**
+
+   Weeks 2–3
+   - Execute A1–A9 assignments.
+   - Extract claim-level evidence.
+   - Build demographic and substance profiles.
+   - Document urban environments and institutional issues.
+
+   **Deliverable:** Nine individual research reports.
+3. **Phase 3 — Cross-agent synthesis**
+
+   Week 4
+   - Compare findings across agents.
+   - Identify overlapping patterns.
+   - Test the betting-related hypotheses.
+   - Separate correlation from causation.
+   - Resolve contradictions where possible.
+
+   **Deliverable:** Consolidated evidence matrix and hypothesis assessment.
+4. **Phase 4 — Evidence audit**
+
+   Week 5
+   - Verify primary sources.
+   - Recheck statistics and denominators.
+   - Audit source quality.
+   - Identify sampling bias.
+   - Flag unsupported conclusions.
+
+   **Deliverable:** Independently reviewed research dataset.
+5. **Phase 5 — Investigative synthesis**
+
+   Week 6
+   - Develop the overall narrative.
+   - Build demographic comparisons.
+   - Explain entry pathways and drug culture.
+   - Analyze the urban drug economy.
+   - Evaluate betting intersections.
+
+   **Deliverable:** Main investigative report.
+6. **Phase 6 — Publication and follow-up**
+   - Prepare executive summary.
+   - Create visualizations and supporting appendices.
+   - Identify unanswered questions.
+   - Develop a second-stage field investigation plan.
+
+   **Deliverable:** Publication-ready research package.
+
+These are planning durations, not guarantees of research completion. Field interviews and access to non-public datasets may require additional time.
+
+## **9. Final deliverables**
+
+The research should produce more than one long document. I recommend a complete research package.
+
+**01. Main investigative report**
+
+Essential
+
+Approximately 40–70 pages, depending on evidence availability.
+
+Contents:
+
+- Executive summary.
+- Bangladesh's urban drug landscape.
+- Yaba and cannabis cultures.
+- Youth demographics and entry pathways.
+- Urban drug economy.
+- Betting and gambling intersections.
+- Treatment, prevention and institutional failures.
+- Findings, limitations and recommendations.
+
+  **02. Evidence database**
+
+  CSV/XLSX or PostgreSQL-ready structured dataset, with source and claim identifiers.
+
+  **03. Demographic and statistical analysis**
+- Substance-use comparisons.
+- Age-of-initiation distributions.
+- Gender and socioeconomic profiles.
+- Treatment access.
+- Betting and substance-use associations.
+
+  **04. Urban research atlas**
+- City-level comparisons.
+- Broad institutional and public-health service geography.
+- Urban vulnerability indicators.
+- Historical geographic trends where documented.
+
+This will avoid publishing live trafficking locations or identifying vulnerable individuals.
+
+**05. Hypothesis and evidence register**
+
+A transparent record of what is established, disputed, preliminary or unsupported.
+
+**06. Follow-up field investigation plan**
+
+Interview protocols, potential expert participants, ethical requirements, unanswered questions and a proposed sampling strategy.
+
+## **10. Research ethics and safeguards**
+
+Because this investigation involves illegal substances and potentially minors, the research needs strict boundaries.
+
+1. Do not expose the identities of users, minors, witnesses or vulnerable people.
+2. Do not publish unverified accusations against individuals or businesses.
+3. Do not approach suspected suppliers or attempt to purchase substances.
+4. Do not conduct interviews with minors without appropriate ethics approval, safeguarding arrangements and legally appropriate consent.
+5. Do not collect private betting-account information, personal messages or financial credentials.
+6. Do not treat drug use as equivalent to drug trafficking.
+7. Do not assume all users experience dependence or criminal involvement.
+8. Separate law-enforcement allegations from judicially established findings.
+
+If primary interviews are introduced, they should be conducted through an appropriate research ethics process and qualified local researchers.
+
+## **11. Master instruction for the research agents**
+
+This is the common instruction that should govern all nine research agents and the evidence auditor.
+
+```
+
+PROJECT: BEHIND THE HIGH
+LOCATION: URBAN BANGLADESH
+RESEARCH MODE: DEEP INVESTIGATIVE RESEARCH
+
+ROLE:
+You are a specialist investigative research agent
+working on a coordinated investigation into drug
+culture and substance use in urban Bangladesh.
+
+OBJECTIVE:
+Investigate the social, demographic, economic,
+cultural and institutional dimensions of substance
+use, with particular emphasis on yaba and cannabis.
+
+RESEARCH REQUIREMENTS:
+
+1. Use primary sources wherever possible.
+2. Search English and Bangla publications.
+3. Retrieve original research papers and reports.
+4. Record publication dates and data collection dates.
+5. Extract statistics with their original denominators.
+6. Distinguish national data from urban data.
+7. Separate drug users, sellers, traffickers and
+   people affected by drug-related exploitation.
+8. Identify early exposure and social pathways.
+9. Examine socioeconomic and psychological factors.
+10. Investigate betting only within the assigned
+    research scope.
+11. Distinguish association from causation.
+12. Document contradictory findings.
+13. Never fabricate statistics or citations.
+14. Never present an assumption as a finding.
+15. Protect vulnerable individuals and sources.
+
+OUTPUT FORMAT:
+
+A. Research questions
+B. Executive findings
+C. Historical context
+D. Demographic findings
+E. Statistical evidence
+F. Social and economic analysis
+G. Geographic comparisons
+H. Supporting sources
+I. Contradictory evidence
+J. Research limitations
+K. Unanswered questions
+L. Follow-up research recommendations
+
+Every major factual finding must have a source ID
+and a direct reference to the supporting evidence.
+
+Do not submit a general essay.
+Submit structured research that can be independently
+reviewed and combined with other agent findings.
+
+The lead investigator will consolidate all reports.
+
+```
+
+## **12. Definition of completion**
+
+The research is not complete simply because the agents have written their reports.
+
+It is complete when:
+
+- Major claims have traceable sources.
+- Statistics have been checked against original studies.
+- Demographic findings have appropriate denominators.
+- Conflicting evidence is documented.
+- The betting relationship has been independently assessed.
+- The distinction between drug consumption and trafficking is maintained.
+- The final narrative does not overstate what the evidence establishes.
+
+**Project acceptance criteria**
+
+Research completion checklist
+
+## **0/9**
+
+All nine research assignments completed
+
+Primary-source bibliography established
+
+Claim-level evidence database populated
+
+National and urban statistics distinguished
+
+Yaba and cannabis investigations completed
+
+Youth entry-pathway analysis completed
+
+Betting hypotheses evaluated
+
+Independent evidence audit completed
+
+Final report and appendices produced
+
