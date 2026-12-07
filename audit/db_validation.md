@@ -1,15 +1,21 @@
 # Automatic database validation
 
-Sources: 73 · Claims: 128
+Sources: 229 · Claims: 459
 
 | Agent | Sources | Claims |
 |---|---|---|
+| A1 | 26 | 65 |
+| A2 | 28 | 52 |
+| A3 | 22 | 54 |
+| A4 | 20 | 53 |
+| A5 | 32 | 57 |
+| A6 | 28 | 50 |
 | A7 | 22 | 32 |
 | A8 | 28 | 59 |
 | A9 | 23 | 37 |
 
-Source grades: A=7, B=17, C=44, D=5
-Claim status: corroborated=48, disputed=3, preliminary=48, unsupported=9, verified=20
+Source grades: A=14, B=48, C=156, D=11
+Claim status: corroborated=68, disputed=20, preliminary=269, rejected=1, unsupported=22, verified=79
 
 ## Checks
 
@@ -22,3 +28,10 @@ Claim status: corroborated=48, disputed=3, preliminary=48, unsupported=9, verifi
 - **Sources with invalid grade**: 0
 - **Sources without URL or DOI**: 0
 - **Sources without publication date**: 0
+
+## A10 audit tables
+
+- Contradictions loaded: 58
+- Audit findings loaded: 303
+- Sources with audit_status set: 110
+- Audit file problems: 0

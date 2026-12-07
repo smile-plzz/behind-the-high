@@ -5,6 +5,9 @@ Outputs:
   data/sources.csv, data/claims.csv      merged tables
   data/evidence.sqlite                   SQLite build of data/schema.sql
   audit/db_validation.md                 automatic checks (A10 input)
+Optional inputs (A10 evidence audit; loaded when present):
+  data/audit/contradictions.csv          -> contradictions table
+  data/audit/audit_findings.csv          -> audit_findings table; sets sources.audit_status
 """
 import csv
 import glob
@@ -39,6 +42,56 @@ def read(pattern, cols):
                     r.pop(None)
                 rows.append({c: (r.get(c) or "").strip() for c in cols})
     return rows, problems
+
+
+AUDIT = os.path.join(ROOT, "data", "audit")
+# Worst-first ranking used to summarise several findings on one source.
+RESULT_RANK = ["rejected", "downgraded", "flagged", "corrected", "pass"]
+
+
+def load_audit(con, source_ids):
+    """Load data/audit/*.csv (A10) if present; set sources.audit_status.
+
+    Backward compatible: if the audit files are absent, nothing changes and
+    sources.audit_status keeps its schema default ('pending').
+    audit_status = worst result among findings targeting the source
+    (rejected > downgraded > flagged > corrected > pass), plus
+    '; duplicate_of:<id>' when a duplicate_source finding names a canonical row.
+    """
+    summary = {"contradictions": 0, "audit_findings": 0, "sources_audited": 0, "problems": []}
+    path = os.path.join(AUDIT, "contradictions.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                con.execute("INSERT OR REPLACE INTO contradictions VALUES (?,?,?,?,?)",
+                            [(r.get(k) or "").strip() for k in
+                             ("contradiction_id", "claim_a", "claim_b", "description", "resolution")])
+                summary["contradictions"] += 1
+    path = os.path.join(AUDIT, "audit_findings.csv")
+    if not os.path.exists(path):
+        return summary
+    worst, dup = {}, {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            row = [(r.get(k) or "").strip() for k in ("audit_id", "target_id", "check_type", "result", "note")]
+            con.execute("INSERT OR REPLACE INTO audit_findings VALUES (?,?,?,?,?)", row)
+            summary["audit_findings"] += 1
+            aid, target, check, result, note = row
+            if result not in RESULT_RANK:
+                summary["problems"].append(f"{aid}: unknown result '{result}'")
+                continue
+            if target not in source_ids:
+                continue
+            if target not in worst or RESULT_RANK.index(result) < RESULT_RANK.index(worst[target]):
+                worst[target] = result
+            m = re.search(r"duplicate_of:([A-Z0-9]+-S\d+)", note)
+            if check == "duplicate_source" and m:
+                dup[target] = m.group(1)
+    for sid, res in worst.items():
+        status = res + (f"; duplicate_of:{dup[sid]}" if sid in dup else "")
+        con.execute("UPDATE sources SET audit_status=? WHERE source_id=?", (status, sid))
+    summary["sources_audited"] = len(worst)
+    return summary
 
 
 def main():
@@ -77,11 +130,13 @@ def main():
     schema = open(os.path.join(ROOT, "data", "schema.sql"), encoding="utf-8").read()
     schema = re.sub(r"CHECK \([^)]*\)\)", "", schema)  # relax checks; validated below
     con.executescript(schema)
+    seen_src = []
     seen = set()
     for s in sources:
         if s["source_id"] in seen:
             continue
         seen.add(s["source_id"])
+        seen_src.append(s["source_id"])
         con.execute(f"INSERT INTO sources ({','.join(SRC_COLS)}) VALUES ({','.join('?'*len(SRC_COLS))})",
                     [s[c] for c in SRC_COLS])
     seen = set()
@@ -91,6 +146,7 @@ def main():
         seen.add(c["claim_id"])
         con.execute(f"INSERT INTO claims ({','.join(CLM_COLS)}) VALUES ({','.join('?'*len(CLM_COLS))})",
                     [c[k] for k in CLM_COLS])
+    audit_summary = load_audit(con, set(seen_src))
     con.commit()
 
     by_agent = {}
@@ -120,6 +176,12 @@ def main():
               ("Sources without publication date", no_pubdate)]
     for name, items in checks:
         out.append(f"- **{name}**: {len(items)}" + (f" — {', '.join(items[:40])}" if items else ""))
+    out += ["", "## A10 audit tables", "",
+            f"- Contradictions loaded: {audit_summary['contradictions']}",
+            f"- Audit findings loaded: {audit_summary['audit_findings']}",
+            f"- Sources with audit_status set: {audit_summary['sources_audited']}",
+            f"- Audit file problems: {len(audit_summary['problems'])}"
+            + (f" — {', '.join(audit_summary['problems'][:20])}" if audit_summary['problems'] else "")]
     os.makedirs(os.path.join(ROOT, "audit"), exist_ok=True)
     with open(os.path.join(ROOT, "audit", "db_validation.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")

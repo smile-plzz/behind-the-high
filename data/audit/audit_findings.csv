@@ -1,0 +1,304 @@
+audit_id,target_id,check_type,result,note
+AF-0001,A2-S01,primary_spot_check,pass,"Europe PMC XML (PMC13456272) Table 1 & Table 3 re-read: 481 F/257 M/278 aged<=15 of 1,016; street 291 (28.6%), family 378, mess 241, floating 106; primary or less 566 (55.7%); sex work 251 (24.7%); coercion: children 3.0% (n=278), women non-sex-work 19.3% (n=230), women sex workers 20.0% (n=251), men 0.0% (n=257). All A2-C003..C012 values match. Fieldwork 23 Apr 2023-5 Feb 2024; 1,315 approached, 1,016 analysed. Paper uses 'drug trafficking' in title/abstract and 'drug selling' in methods."
+AF-0002,A4-S01,primary_spot_check,corrected,"Same article. PLOS HTML tables are images, but Europe PMC XML has them as text, so A4's 'sex split unreadable' limitation is lifted. A4-C008 follows the paper's text ('coercion was an important reason' for children), which Table 3 contradicts (3.0%); A4-C008 set to disputed and A4 report wording corrected."
+AF-0003,A1-S03,primary_spot_check,pass,"ANN/Daily Star re-read: 8,194,605 total; 'nearly 5%'; 13 districts/26 upazilas/8 divisions; Feb-Jun 2025; cannabis ~61 lakh; yaba 22.92 lakh; alcohol 20.20 lakh; heroin 32.26 lakh; codeine 33.9 lakh; ice 11,888; LSD 5,095; PWID ~39,000; 33%/59% first use 8-17/18-25; divisional rates and counts match A1-C017/C018. No respondent n, no 5,351/3,468, no 3.58%/1.35%/4.88%."
+AF-0004,A1-S04,primary_spot_check,pass,"Prothom Alo (Bangla, 25 Jan 2026) re-read: 82 lakh; 4.88%; 13 districts; 26 upazilas; 8 divisions; cannabis ~61 lakh; yaba ~23 lakh; PWID ~39,000; 13% received treatment; 33%/59%; divisional rates as A1-C017. Exact 81,94,651 not in text; 5,280/5,351/3,468/3.58/1.35 absent."
+AF-0005,A1-S05,primary_spot_check,pass,"BSS (18 Apr 2026) re-read: 'about 82 lakh'; 4.88%; 5,280 respondents; 13 districts/26 upazilas; 'only 13% receive treatment or rehabilitation'; more than half attempted to quit; 402 approved private centres. Note wording 'receive' (current) vs 'ever received' in other relays."
+AF-0006,A1-S01,primary_spot_check,flagged,UNB page re-opened but article body not returned to A10 (navigation only). Figures not re-verified at this URL by A10; they are confirmed in A1-S03/A1-S04/A1-S05.
+AF-0007,A1-S02,primary_spot_check,flagged,Jagonews24 returned HTTP 403 to A10; not re-verified.
+AF-0008,A2-S03,primary_spot_check,pass,"Prothom Alo English (26 Jun 2025) re-read: 8.3 million 'drug addicts'; 4.89% of 169.83 million; >5,000 respondents; 16 districts; cannabis 6.1m; yaba 2.3m; alcohol 2.02m; heroin 320,000; phensedyl and similar 346,000; men 7.76m, women 285,000, children/adolescents 255,000."
+AF-0009,A6-S07,primary_spot_check,pass,Ittefaq (25 Jun 2026) re-read: ~61 lakh cannabis users; ~82 lakh total; 4.88%; no cannabis % of population (3.58% absent); no sex/age breakdown for cannabis. Refers to the university by its former name (BSMMU).
+AF-0010,A7-S01,primary_spot_check,pass,"PDF text extracted by A10: 37 male students, two Rajshahi universities, 'purposive' + snowball; Table 6: 32/37 'taking drugs' = chain smokers 9, marijuana 13, sleeping pills 3, phensedyl 5, others 2; 27/37 committed crime for betting; 12/37 entered via friends; self-harm 2/37 (table 5.40%, text 5.43%); text claims '86% ... using substances ... to cope'. DOI 10.51244/IJRSI.2024.1106002, published 27 Jun 2024. A7-C009/C010 recomputation correct. Paper names betting platforms (correctly not reproduced by A7)."
+AF-0011,A7-S03,primary_spot_check,pass,"RePEc/IDEAS record confirms title, four authors, IJRSI 11(6):14-20, June 2024, n=37, purposive + snowball."
+AF-0012,A8-S24,primary_spot_check,corrected,"Amnesty item re-read: lead says authorities 'allegedly killed 466 people in 2018 under the guise of an anti-drugs campaign'; body says '466 suspected extrajudicial executions in 2018 alone', threefold rise on 2017; 7 cases documented; 40 interviews. Both A8-C058 and A9-C020 paraphrases are partly right; harmonised wording added. The page carries no government rebuttal; the 'government disputes' statement needs a separate source."
+AF-0013,A9-S09,primary_spot_check,pass,Same Amnesty item at the /press-release/ URL (A8-S24 uses /news/); duplicate. 466 / 7 cases confirmed.
+AF-0014,A1-S22,primary_spot_check,pass,"Oman Med J 31(5) PMC4996964 re-read: n=105 (Jul-Dec 2013, private Dhaka clinic); male 95 (90.5%); opioids 83, cannabinoids 58, alcohol 43, amphetamine (yaba) 42, sedatives 15; first-use reasons curiosity 45 (42.9%), peer 44 (41.9%), fun 41 (39.0%), availability 17 (16.2%); onset <=15 24 (22.9%), 16-20 43, 21-25 31, 26-30 6, >30 1. All A1-C061, A2-C036/C037, A3-C011/C012, A6-C037/C038 values match."
+AF-0015,A2-S14,primary_spot_check,pass,"BMC Public Health 26:174 re-read: n=509 (random halls at 4 universities, 26 May-31 Jul 2025); current use 16.1%; men 72/360 (20.0%) vs women 10/149 (6.7%); income 23.4/9.6/13.0%; universities 16.8/15.2/16.1/16.2%; friends aOR 2.199 (1.005-4.811); family history aOR 5.834. Article itself inconsistent (text 2.11, discussion 2.19); table value 2.20 is correct. Count 82 is derived from 16.1%."
+AF-0016,A2-S13,primary_spot_check,corrected,"BMC Public Health 24:2769 re-read: n=1,485 convenience sample, Feb 2024; 150/1,485 (10.1%); women 63/618 (10.2%) vs men 87/867 (10.0%); urban 67/555 vs rural 82/922 (p=0.049) but adjusted rural AOR 0.67 (p=0.074) not significant; income >30,000 BDT 12.2% bivariate but adjusted AOR 1.78 (p=0.101) not significant; joint family AOR 1.71. 'Drug use' = single yes/no item (marijuana/heroin/yaba). A2-C030 limitation corrected (bivariate only)."
+AF-0017,A2-S27,primary_spot_check,pass,"Harm Reduction J 10:14 re-read: prospective cohort, 3 NGO clinics, Jan 2008-Feb 2009; relapse women 64/89 (71.9%), men 67/123 (54.5%, count inferred); median age 25 vs 32; slum 48/110 vs 8/150; heroin primary 80/110 vs 25/150; bup/pethidine 123/150 men. Predictors match A8-C037 (living with PWUD friends/dealers, unstable housing post-discharge in men)."
+AF-0018,A4-S07,primary_spot_check,pass,"Prothom Alo English (18 Nov 2026) re-read: 'DNC's latest intelligence report lists 23,036 people as drug kingpins'; Dhaka 4,839; Chattogram 4,766; DMP >=400 kingpins in capital; CID: most listed are mid/street-level; 48 ML cases (CID 39, DNC 9); 10,09,067 narcotics cases; Tk 19.3m frozen; Tk 370.3m identified. Matches A4-C025/C026/C027."
+AF-0019,A4-S08,primary_spot_check,pass,"Prothom Alo English (16 Nov 2026): 5,280 respondents in 13 districts/26 upazilas confirmed; residents' allegations about local political figures unnamed. The 23,036 figure is NOT in this article (it is in A4-S07, correctly cited)."
+AF-0020,A9-S19,primary_spot_check,pass,"Bangla Tribune (5 Oct 2026) re-read: joint DNC/intelligence list 20,891 = 1,620 godfathers + 6,227 wholesalers + 13,044 retailers; police list 19,045; BGB 3,964; Dhaka division 231 godfathers; article itself notes lists are uncoordinated and overlap unknown."
+AF-0021,A4-S06,primary_spot_check,pass,"Daily Star (26 Jun 2025) re-read: 1,22,422 cases Jan 2020-Apr 2025; 13,376 disposed (~11%); 7,539 acquittals (56.36%); 1,30,882 arrested (14,329 faced trial); DNC annual report."
+AF-0022,A4-S10,primary_spot_check,pass,"Prothom Alo (23 Nov 2022) re-read: Cox's Bazar District and Sessions Judge Court convicted 101 Teknaf accused in drug case, 1.5 years RI + Tk 20,000 each; acquitted in arms case; 83 absconding, 18 present; court: surrendered 'to protect themselves'."
+AF-0023,A4-S09,primary_spot_check,pass,"Daily Star (17 Feb 2019) re-read: 73 on Home Ministry Teknaf list; 24 surrendered, 6 killed in clashes, 43 at large; 102 surrendered in total (incl. relatives of a former MP and local representatives; names not reproduced)."
+AF-0024,A3-S12,primary_spot_check,pass,"Population Council 2025 PDF text extracted by A10: TLS survey n=883 street-connected boys 12-17; 18.6% ever used drugs (exec summary 18.5%); first use 12.7 years; 64.0% started independently, 20.7% imitating, 15.2% coerced by friends/co-workers/miscreants (text, not table); 'feel good' 70.7%; 6.3% of all boys forced to consume alcohol/drugs. Matches A3-C035..C039."
+AF-0025,A3-S22,primary_spot_check,pass,"Dhaka Tribune (30 Dec 2023) re-read: '58% of the country's street children are grappling with drug addiction' attributed to a 2022 DNC study; 15.2% addicted to dandy; no sample, method or geography given. A3-C054 'disputed' is correct; not usable."
+AF-0026,A1-S16,primary_spot_check,pass,"Prothom Alo English (11 May 2023) re-read: ice 65 g (2020), 36.798 kg (2021), 113.331 kg (2022), 66 kg (Jan-Apr 2023); yaba 2022 45.87m, 2018 53.05m; attributes '3.6 million drug addicts' to the NIMH 2017-18 survey; ice 'more popular among ... rich families' is a DNC official's quote."
+AF-0027,A2-S21,primary_spot_check,pass,"Prothom Alo English (27 Jun 2023) re-read: CDATC patients aged 15-30: 915/1,329 (2019-22) and 1,682/2,853 (2015-18); also attributes 3.6 million to NIMH (press extrapolation, see X-007)."
+AF-0028,A8-S02,primary_spot_check,corrected,"ANN/Daily Star (27 Aug 2026) re-read: 199 govt vs 6,190 private beds; govt treated 13,024 (2024) -> 7,159 (2025); private 26,052 -> 32,482; women and children 1,242 (2020) -> 434 (2025), 127 inpatients vs 1,955 men; Tejgaon 124 beds, expanding to 250, treating 28 adult men, 4 of 18 doctors; officials estimate ~65% relapse. Totals 39,076/39,641 in A8-C011 are sums (derived) - labelled."
+AF-0029,A1-S19,primary_spot_check,pass,"Dawn/AFP (11 Feb 2019) re-read: record 53 million methamphetamine pills seized in 2018, +33% on 2017 (DNC)."
+AF-0030,A9-S14,primary_spot_check,corrected,Emerald abstract re-read: 400 participants; 65.6% and 50.15% have no stated denominator and are not whole-number shares of 400; subgroup figures imply small subgroups. A9-C029 denominator corrected.
+AF-0031,A8-S11,primary_spot_check,flagged,BMC Digital Health article redirects to Springer login; A10 could not open it. OST retention figures (A8-C044) remain unverifiable and internally inconsistent -> disputed.
+AF-0032,A6-S04,primary_spot_check,pass,"NCA 2018 s.36 table re-read: Kha-1 cannabis products <=5 kg 6m-5y, 5-15 kg 5-7y, >15 kg 7-10y; plants <=50/50-500/>500; no death or life for cannabis (A6-C019 correct; '2 kg death' claim A6-C025 rightly rejected). Ka-4 ('any narcotic' row): <=5 g 1-5y; 5-25 g 5-10y; >25 g death or life. Ka-6 bands 5/25/50 g. First Schedule not visible, so which Ka serial lists methamphetamine is unconfirmed."
+AF-0033,A4-S13,primary_spot_check,pass,"Dhaka Tribune (12 Sep 2026) re-read: DNC says ~25% of those involved in smuggling, transport and sales are children, mostly under 16; no method or denominator. A4-C037 preliminary is correct."
+AF-0034,BASELINE-1,other,corrected,"National estimation: total, design (NSUM; 13 districts; 26 upazilas; 8 divisions; Feb-Jun 2025; BMU+RMCL under DNC) VERIFIED as reported in independent outlets. 8.3m = superseded June 2025 pre-release (16 districts); disseminated figure 81,94,651 (ANN 8,194,605). 4.88% is reported (Prothom Alo, BSS, Ittefaq) but does not reproduce from 8.19m/169.83m (=4.83%); it does reproduce from 8.3m/169.83m (=4.887%). 3.58% and 1.35% are DERIVED (6.08m and 2.292m / 169.83m), never published. 5,351 and 3,468 NOT FOUND in any source (only 5,280 respondents is published). Primary report not public."
+AF-0035,BASELINE-2,other,corrected,"PLOS ONE 10 Aug 2026 (doi:10.1371/journal.pone.0349429) VERIFIED: n=1,016 (of 1,315), Dhaka, purposive then snowball, fieldwork Apr 2023-Feb 2024. Correction: paper's term is 'drug trafficking' (methods also say 'drug selling'); eligibility = currently selling or distributing. A2 and A4 extractions reconciled: A2's table values are correct (A10 re-read Europe PMC XML); A4's approximations consistent; A4's coercion framing for children contradicted by Table 3 (3.0%)."
+AF-0036,BASELINE-3,other,corrected,"2024 Rajshahi 37-student study VERIFIED as publication (Hosain et al., IJRSI 11(6):14-20, 27 Jun 2024, DOI 10.51244/IJRSI.2024.1106002). Correction: all male bettors; no comparison group; 'drug addiction' = any reported use incl. 9 chain smokers; non-tobacco use 23/37; 'to cope' unsupported by data. Low evidentiary weight."
+AF-0037,A2-S03,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0038,A2-S04,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0039,A2-S05,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0040,A2-S06,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0041,A2-S07,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0042,A2-S08,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0043,A2-S21,status_calibration,downgraded,quality_grade B->C. news report of unpublished survey / single-centre data; harmonised with duplicate rows graded C by A1/A8/A9
+AF-0044,A9-S04,status_calibration,downgraded,quality_grade B->C. news report of unpublished primary study (A9 self-flag); harmonised with A1-S01/A1-S04
+AF-0045,A9-S05,status_calibration,downgraded,quality_grade B->C. news report of unpublished primary study (A9 self-flag); harmonised with A1-S01/A1-S04
+AF-0046,A8-S11,status_calibration,downgraded,quality_grade B->C. read as search snippet only; title/authors unverified (A8 self-flag)
+AF-0047,A8-S17,status_calibration,downgraded,quality_grade B->C. read as search snippet only; title/authors unverified (A8 self-flag)
+AF-0048,A3-S06,status_calibration,downgraded,quality_grade B->C. convenience online sample (BMC Public Health 26:631); harmonised with A2-S15
+AF-0049,A5-S11,status_calibration,downgraded,quality_grade B->C. convenience online sample (BMC Public Health 26:631); harmonised with A2-S15
+AF-0050,A6-S14,status_calibration,downgraded,quality_grade B->C. convenience online sample (BMC Public Health 26:631); harmonised with A2-S15
+AF-0051,A5-S10,status_calibration,downgraded,quality_grade B->C. convenience sample (BMC Public Health 24:2769); harmonised with A2-S13/A3-S08
+AF-0052,A6-S13,status_calibration,downgraded,quality_grade B->C. convenience sample (BMC Public Health 24:2769); harmonised with A2-S13/A3-S08
+AF-0053,A2-S01,status_calibration,corrected,"quality_grade C->B. peer-reviewed, full text read, large n, transparent methods; harmonised with A4-S01 (non-probability sample handled by population labelling)"
+AF-0054,A2-S27,status_calibration,corrected,quality_grade C->B. prospective cohort in 3 NGO clinics; harmonised with A8-S09
+AF-0055,A8-S09,status_calibration,downgraded,"quality_grade A->B. prospective cohort in 3 NGO clinics, 2-month follow-up; not population-robust; harmonised with A2-S27"
+AF-0056,A2-S11,status_calibration,corrected,quality_grade B->A. secondary analysis of nationally representative GSHS 2014; harmonised with A3-S05
+AF-0057,A6-S27,status_calibration,corrected,quality_grade D->C. established outlet feature; harmonised with duplicate A5-S22
+AF-0058,A9-S06,status_calibration,flagged,Grade B kept (peer-reviewed national survey article) but access is snippet-level and metadata give 2018 and 2020; claims on it rely on the full NIMH report A1-S08 for confirmation.
+AF-0059,A1-C019,derived_figure,downgraded,"verified->preliminary. A1 arithmetic on a press-relayed divisional table; a derived consistency check, not a published finding"
+AF-0060,A3-C015,status_calibration,downgraded,corroborated->preliminary. same AMIC dataset as A8-S25; not independent corroboration
+AF-0061,A3-C051,status_calibration,downgraded,"corroborated->preliminary. one public centre relayed by one outlet (Prothom Alo); A2-C042/A9-C017 extract the same article, so not independent; values confirmed by A10"
+AF-0062,A9-C017,status_calibration,downgraded,verified->preliminary. one public centre relayed by one outlet; duplicate of A2-C042/A3-C051; values confirmed by A10
+AF-0063,A2-C049,status_calibration,downgraded,verified->preliminary. single grade-C purposive 2004-05 sample
+AF-0064,A2-C052,status_calibration,downgraded,verified->preliminary. single grade-C NGO sample with internal inconsistencies noted by A2
+AF-0065,A3-C028,status_calibration,downgraded,verified->preliminary. single grade-C convenience sample (duplicate source of A2-S13); values confirmed by A10
+AF-0066,A6-C034,status_calibration,downgraded,verified->preliminary. single grade-C convenience sample (source re-graded C); values confirmed by A10
+AF-0067,A4-C013,status_calibration,downgraded,corroborated->preliminary. UNODC report not read; quotation relayed by one outlet
+AF-0068,A4-C017,status_calibration,downgraded,corroborated->preliminary. UNODC 2023 quoted second-hand by one outlet
+AF-0069,A4-C021,status_calibration,downgraded,corroborated->preliminary. single outlet relaying DNC annual report (A10 confirmed figure in source)
+AF-0070,A4-C022,status_calibration,downgraded,"corroborated->preliminary. single outlet relaying DNC annual report (A10 confirmed 7,539/13,376 = 56.36%)"
+AF-0071,A4-C023,status_calibration,downgraded,corroborated->preliminary. single outlet relaying DNC annual report (A10 confirmed)
+AF-0072,A4-C025,status_calibration,downgraded,corroborated->preliminary. single outlet (A10 confirmed 48 = 39 CID + 9 DNC)
+AF-0073,A4-C032,status_calibration,downgraded,corroborated->preliminary. single outlet (A10 confirmed 73/24/6/43)
+AF-0074,A4-C033,status_calibration,downgraded,"corroborated->preliminary. press report of judgment, judgment not read (A10 confirmed 101, 1.5 yrs, 83 absconding)"
+AF-0075,A4-C034,status_calibration,downgraded,corroborated->preliminary. court observation known only via one press report
+AF-0076,A4-C035,status_calibration,downgraded,corroborated->preliminary. single truncated press source
+AF-0077,A4-C040,status_calibration,downgraded,corroborated->preliminary. author's blog summary; peer-reviewed full texts (A4-S14/S15) not read
+AF-0078,A5-C052,status_calibration,downgraded,verified->preliminary. abstract-only access (NON-BANGLADESHI)
+AF-0079,A5-C053,status_calibration,downgraded,verified->preliminary. abstract-only access (NON-BANGLADESHI)
+AF-0080,A5-C054,status_calibration,downgraded,verified->preliminary. abstract-only access (NON-BANGLADESHI)
+AF-0081,A6-C043,status_calibration,downgraded,verified->preliminary. abstract-only access (NON-BANGLADESHI)
+AF-0082,A7-C017,status_calibration,downgraded,verified->preliminary. abstract-only access (NON-BANGLADESHI)
+AF-0083,A7-C018,status_calibration,downgraded,corroborated->preliminary. abstract snippet only; journal not verified
+AF-0084,A7-C019,status_calibration,downgraded,corroborated->preliminary. abstract snippet only
+AF-0085,A7-C020,status_calibration,downgraded,corroborated->preliminary. abstract/snippet only; media-derived count
+AF-0086,A6-C004,status_calibration,downgraded,corroborated->preliminary. 1989 sale-ban date rests on a commentary and Wikipedia only; no primary gazette
+AF-0087,A6-C012,status_calibration,downgraded,"corroborated->preliminary. original not opened; both academic citations relay the same newspaper item, so not independent"
+AF-0088,A6-C014,status_calibration,downgraded,verified->preliminary. single-outlet event report
+AF-0089,A6-C015,status_calibration,downgraded,verified->preliminary. single-outlet event report; motive disputed
+AF-0090,A6-C049,status_calibration,downgraded,verified->preliminary. single-outlet event report
+AF-0091,A7-C021,status_calibration,downgraded,corroborated->preliminary. single journalism source; police statement
+AF-0092,A7-C022,status_calibration,downgraded,corroborated->preliminary. single journalism source; gambling and hundi combined
+AF-0093,A7-C024,status_calibration,downgraded,corroborated->preliminary. single source row (TBS); gazette not read
+AF-0094,A7-C025,status_calibration,downgraded,corroborated->preliminary. search snippet of an op-ed
+AF-0095,A7-C026,status_calibration,downgraded,corroborated->preliminary. single journalism source; unnamed officials
+AF-0096,A7-C032,status_calibration,downgraded,corroborated->preliminary. search snippet only
+AF-0097,A8-C023,status_calibration,downgraded,verified->preliminary. machine summary of pre-2026-amendment text; not checked against Act No. of 2026 (A6-S05)
+AF-0098,A8-C024,status_calibration,downgraded,verified->preliminary. machine summary of pre-2026-amendment text
+AF-0099,A8-C025,status_calibration,downgraded,verified->preliminary. machine summary of pre-2026-amendment text
+AF-0100,A8-C026,status_calibration,downgraded,verified->preliminary. machine summary of pre-2026-amendment text
+AF-0101,A9-C008,status_calibration,downgraded,corroborated->preliminary. pre-release figures relayed only by one publisher (Prothom Alo EN/BN); A10 confirmed text
+AF-0102,A9-C009,status_calibration,downgraded,corroborated->preliminary. single publisher; category overlap unclear
+AF-0103,A9-C024,status_calibration,downgraded,corroborated->preliminary. ASK count relayed by one outlet; ASK data not read
+AF-0104,A9-C032,status_calibration,downgraded,verified->preliminary. single grade-C qualitative study; adjacent (not drug-specific)
+AF-0105,A1-C061,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0106,A2-C036,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0107,A2-C037,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0108,A3-C011,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0109,A3-C012,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0110,A6-C037,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0111,A6-C038,status_calibration,downgraded,"verified->preliminary. single private-clinic grade-C study (one source logged by 4 agents, so not independent); values re-confirmed by A10 against PMC full text"
+AF-0112,A3-C020,status_calibration,downgraded,verified->preliminary. convenience online sample; source re-graded C (duplicate of A2-S15)
+AF-0113,A3-C021,status_calibration,downgraded,verified->preliminary. convenience online sample; source re-graded C (duplicate of A2-S15)
+AF-0114,A3-C022,status_calibration,downgraded,verified->preliminary. convenience online sample; source re-graded C (duplicate of A2-S15)
+AF-0115,A3-C023,status_calibration,downgraded,verified->preliminary. convenience online sample; source re-graded C (duplicate of A2-S15)
+AF-0116,A3-C024,status_calibration,downgraded,verified->preliminary. convenience online sample; source re-graded C (duplicate of A2-S15)
+AF-0117,A8-C001,status_calibration,downgraded,"corroborated->preliminary. 199 govt beds independently matched in A8-C002, but 6,190 private beds is single-source (A10 confirmed in A8-S02)"
+AF-0118,A8-C002,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0119,A8-C003,status_calibration,downgraded,"corroborated->preliminary. 402 centres: A8-S01 and A1-S05 are the same BSS wire (A10 confirmed in A1-S05), so one source"
+AF-0120,A8-C008,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0121,A8-C010,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0122,A8-C013,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0123,A8-C020,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0124,A8-C027,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0125,A8-C030,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0126,A8-C031,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0127,A8-C032,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0128,A8-C055,status_calibration,downgraded,corroborated->preliminary. single grade-C journalism source; no independent second source for the specific figure (A8 self-flag)
+AF-0129,A9-C004,status_calibration,downgraded,corroborated->disputed. the NIMH report gives no absolute national estimate (A1-C032); 3.6 million is a press extrapolation of 3.3% (A10 confirmed Prothom Alo attributes it to NIMH)
+AF-0130,A8-C044,status_calibration,downgraded,preliminary->disputed. internally inconsistent baselines (29% vs 14.4%); source inaccessible to A10 (Springer login)
+AF-0131,A4-C008,primary_spot_check,downgraded,"verified->disputed. paper text says coercion was 'important' for children, but Table 3 gives 3.0% for children (19.3%/20.0% women; 0.0% men); see A2-C011/C012 and X-021"
+AF-0132,A8-C016,status_calibration,corrected,"preliminary->corroborated. 13% confirmed by A10 in independent outlets (Prothom Alo BN A1-S04, BSS A1-S05); harmonised with A9-C014. Definition differs between relays (ever received / currently receive / had access); denominator unpublished"
+AF-0133,A8-C017,status_calibration,corrected,"preliminary->corroborated. 13% confirmed by A10 in independent outlets (Prothom Alo BN A1-S04, BSS A1-S05); harmonised with A9-C014. Definition differs between relays (ever received / currently receive / had access); denominator unpublished"
+AF-0134,A3-C049,status_calibration,corrected,"preliminary->corroborated. 33%/59% confirmed by A10 in ANN, Prothom Alo and Ittefaq; harmonised with A2-C017/A9-C013 (denominator unpublished)"
+AF-0135,A9-C007,status_calibration,corrected,preliminary->corroborated. abstract-level figures match the NIMH full report read by A1 (A1-S08); harmonised with A5-C027
+AF-0136,A2-C020,status_calibration,downgraded,"verified->corroborated. abstract-only access; values match NIMH full report A1-S08 (same survey, so 'corroborated' not 'verified')"
+AF-0137,A2-C021,status_calibration,downgraded,"verified->corroborated. abstract-only access; values match NIMH full report A1-S08 (same survey, so 'corroborated' not 'verified')"
+AF-0138,A2-C001,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0139,A2-C002,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0140,A2-C013,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0141,A6-C001,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0142,A6-C031,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0143,A7-C001,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0144,A7-C002,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0145,A9-C001,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0146,A9-C003,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0147,A9-C015,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0148,A9-C035,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0149,A9-C036,status_calibration,pass,"statement/bibliographic claim about what a document says or does, read in full; 'verified' retained"
+AF-0150,A1-C001,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0151,A1-C003,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0152,A1-C004,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0153,A1-C007,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0154,A1-C009,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0155,A1-C011,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0156,A1-C012,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0157,A1-C017,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0158,A1-C018,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0159,A2-C016,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0160,A2-C017,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0161,A2-C018,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0162,A6-C027,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0163,A6-C030,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0164,A9-C010,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0165,A9-C011,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0166,A9-C012,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0167,A9-C013,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0168,A9-C014,status_calibration,pass,'corroborated' retained: NSUM press relays (independent outlets reporting the 25 Jan 2026 dissemination; A10 confirmed in A1-S03/A1-S04/A1-S05). Corroborated AS REPORTED; primary report unpublished
+AF-0169,A1-C036,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0170,A1-C037,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0171,A1-C038,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0172,A1-C039,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0173,A1-C041,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0174,A1-C042,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0175,A1-C047,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0176,A1-C048,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0177,A4-C014,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0178,A4-C020,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0179,A8-C056,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0180,A9-C027,status_calibration,pass,'corroborated' retained: DNC seizure series relayed by several independent outlets (A10 confirmed Dawn 53m 2018; Prothom Alo 45.87m 2022); enforcement indicator only
+AF-0181,A4-C046,status_calibration,pass,'corroborated' retained: matched by an independent second source
+AF-0182,A6-C003,status_calibration,pass,'corroborated' retained: matched by an independent second source
+AF-0183,A8-C004,status_calibration,pass,'corroborated' retained: matched by an independent second source
+AF-0184,A8-C005,status_calibration,pass,'corroborated' retained: matched by an independent second source
+AF-0185,A5-C027,status_calibration,pass,'corroborated' retained: matched by an independent second source
+AF-0186,A1-C002,status_calibration,pass,"'corroborated' retained as a REPORTED figure (A10 confirmed 4.88% in Prothom Alo, BSS, Ittefaq). Base unpublished; 8,194,651/169.83m = 4.83%, whereas 8.3m/169.83m = 4.887%, so 4.88% may be carried over from the June 2025 pre-release. Use 'about 4.9% (reported 4.88%)'."
+AF-0187,A9-C029,denominator,corrected,Denominator '400' replaced: percentages cannot be shares of 400; item n unknown.
+AF-0188,A9-C013,other,corrected,H1 tag removed (H8;H1 -> H8).
+AF-0189,A8-C058,primary_spot_check,corrected,Wording harmonised after A10 re-read of Amnesty item (see X-011).
+AF-0190,A9-C020,primary_spot_check,corrected,Wording harmonised after A10 re-read of Amnesty item (see X-011).
+AF-0191,A8-C054,other,corrected,'replaces 2018 Act' flagged as inaccurate; statute is an amendment.
+AF-0192,A8-C011,derived_figure,corrected,Totals labelled as derived sums of reported components.
+AF-0193,A2-C030,primary_spot_check,corrected,Bivariate-only associations labelled; A2 report wording softened.
+AF-0194,A6-C022,primary_spot_check,flagged,5 g vs 25 g unresolved (X-013).
+AF-0195,A7-C002,primary_spot_check,corrected,Sampling description completed (purposive + snowball).
+AF-0196,A4-C002,primary_spot_check,pass,Approximate values consistent with exact table values; exact values appended.
+AF-0197,A4-C003,primary_spot_check,pass,Approximate values consistent with exact table values; exact values appended.
+AF-0198,A4-C004,primary_spot_check,pass,Approximate values consistent with exact table values; exact values appended.
+AF-0199,A4-C005,primary_spot_check,pass,Approximate values consistent with exact table values; exact values appended.
+AF-0200,A4-C006,primary_spot_check,pass,Approximate values consistent with exact table values; exact values appended.
+AF-0201,A4-C027,primary_spot_check,pass,"23,036 confirmed in cited source; conflict with 20,891 is real (X-001)."
+AF-0202,A1-C008,derived_figure,pass,3.58% labelled derived (6.08m/169.83m); never cite as published
+AF-0203,A1-C010,derived_figure,pass,1.35% labelled derived (2.292m/169.83m); never cite as published
+AF-0204,A6-C029,derived_figure,pass,3.58% correctly 'unsupported' as a published figure
+AF-0205,A6-C028,derived_figure,pass,~74% labelled agent-derived; overlapping categories
+AF-0206,A2-C014,derived_figure,pass,3.4% women share is A2 computation from pre-release counts
+AF-0207,A2-C008,derived_figure,pass,52.2% of women sellers is A2 computation
+AF-0208,A4-C003,derived_figure,pass,count 278 matches Table 1 exactly
+AF-0209,A7-C010,derived_figure,pass,23/37 recomputed from Table 6; correct
+AF-0210,A5-C032,derived_figure,pass,68/200=34% vs printed 29%; correctly disputed
+AF-0211,A2-S05,duplicate_source,flagged,duplicate_of:A1-S01 (UNB 25 Jan 2026 NSUM report). Row kept; cite A1-S01 as canonical; not independent corroboration.
+AF-0212,A3-S18,duplicate_source,flagged,duplicate_of:A1-S01 (UNB 25 Jan 2026 NSUM report). Row kept; cite A1-S01 as canonical; not independent corroboration.
+AF-0213,A6-S08,duplicate_source,flagged,duplicate_of:A1-S01 (UNB 25 Jan 2026 NSUM report). Row kept; cite A1-S01 as canonical; not independent corroboration.
+AF-0214,A9-S04,duplicate_source,flagged,duplicate_of:A1-S01 (UNB 25 Jan 2026 NSUM report). Row kept; cite A1-S01 as canonical; not independent corroboration.
+AF-0215,A2-S06,duplicate_source,flagged,duplicate_of:A1-S03 (ANN/Daily Star 8.2mil). Row kept; cite A1-S03 as canonical; not independent corroboration.
+AF-0216,A2-S07,duplicate_source,flagged,duplicate_of:A1-S04 (Prothom Alo BN 82 lakh). Row kept; cite A1-S04 as canonical; not independent corroboration.
+AF-0217,A9-S05,duplicate_source,flagged,duplicate_of:A1-S04 (Prothom Alo BN 82 lakh). Row kept; cite A1-S04 as canonical; not independent corroboration.
+AF-0218,A2-S04,duplicate_source,flagged,duplicate_of:A1-S06 (Prothom Alo BN 83 lakh (pre-release)). Row kept; cite A1-S06 as canonical; not independent corroboration.
+AF-0219,A8-S03,duplicate_source,flagged,duplicate_of:A2-S03 (Prothom Alo EN 8.3 million). Row kept; cite A2-S03 as canonical; not independent corroboration.
+AF-0220,A9-S03,duplicate_source,flagged,duplicate_of:A2-S03 (Prothom Alo EN 8.3 million). Row kept; cite A2-S03 as canonical; not independent corroboration.
+AF-0221,A6-S07,duplicate_source,flagged,duplicate_of:A2-S08 (Ittefaq 61 lakh cannabis). Row kept; cite A2-S08 as canonical; not independent corroboration.
+AF-0222,A5-S24,duplicate_source,flagged,duplicate_of:A2-S21 (Prothom Alo EN 'over half' (A3-S19 is the Bangla version of the same data; not independent)). Row kept; cite A2-S21 as canonical; not independent corroboration.
+AF-0223,A9-S02,duplicate_source,flagged,duplicate_of:A2-S21 (Prothom Alo EN 'over half' (A3-S19 is the Bangla version of the same data; not independent)). Row kept; cite A2-S21 as canonical; not independent corroboration.
+AF-0224,A2-S16,duplicate_source,flagged,duplicate_of:A1-S22 (Oman Med J 31(5) private clinic). Row kept; cite A1-S22 as canonical; not independent corroboration.
+AF-0225,A3-S02,duplicate_source,flagged,duplicate_of:A1-S22 (Oman Med J 31(5) private clinic). Row kept; cite A1-S22 as canonical; not independent corroboration.
+AF-0226,A6-S10,duplicate_source,flagged,duplicate_of:A1-S22 (Oman Med J 31(5) private clinic). Row kept; cite A1-S22 as canonical; not independent corroboration.
+AF-0227,A3-S01,duplicate_source,flagged,duplicate_of:A2-S17 (JAFMC de-addiction clinic). Row kept; cite A2-S17 as canonical; not independent corroboration.
+AF-0228,A5-S05,duplicate_source,flagged,duplicate_of:A2-S17 (JAFMC de-addiction clinic). Row kept; cite A2-S17 as canonical; not independent corroboration.
+AF-0229,A5-S06,duplicate_source,flagged,duplicate_of:A2-S19 (Faridpur Med Coll J rehab centres). Row kept; cite A2-S19 as canonical; not independent corroboration.
+AF-0230,A3-S13,duplicate_source,flagged,duplicate_of:A2-S23 (Delta Med Coll J street children). Row kept; cite A2-S23 as canonical; not independent corroboration.
+AF-0231,A3-S14,duplicate_source,flagged,duplicate_of:A2-S24 (medRxiv street children preprint). Row kept; cite A2-S24 as canonical; not independent corroboration.
+AF-0232,A3-S08,duplicate_source,flagged,duplicate_of:A2-S13 (BMC Public Health 24:2769 test-takers). Row kept; cite A2-S13 as canonical; not independent corroboration.
+AF-0233,A5-S10,duplicate_source,flagged,duplicate_of:A2-S13 (BMC Public Health 24:2769 test-takers). Row kept; cite A2-S13 as canonical; not independent corroboration.
+AF-0234,A6-S13,duplicate_source,flagged,duplicate_of:A2-S13 (BMC Public Health 24:2769 test-takers). Row kept; cite A2-S13 as canonical; not independent corroboration.
+AF-0235,A3-S07,duplicate_source,flagged,duplicate_of:A2-S14 (BMC Public Health 26:174 hall residents). Row kept; cite A2-S14 as canonical; not independent corroboration.
+AF-0236,A3-S06,duplicate_source,flagged,duplicate_of:A2-S15 (BMC Public Health 26:631 medical students). Row kept; cite A2-S15 as canonical; not independent corroboration.
+AF-0237,A5-S11,duplicate_source,flagged,duplicate_of:A2-S15 (BMC Public Health 26:631 medical students). Row kept; cite A2-S15 as canonical; not independent corroboration.
+AF-0238,A6-S14,duplicate_source,flagged,duplicate_of:A2-S15 (BMC Public Health 26:631 medical students). Row kept; cite A2-S15 as canonical; not independent corroboration.
+AF-0239,A2-S11,duplicate_source,flagged,duplicate_of:A3-S05 (PLOS ONE 2020 GSHS secondary analysis). Row kept; cite A3-S05 as canonical; not independent corroboration.
+AF-0240,A4-S01,duplicate_source,flagged,duplicate_of:A2-S01 (PLOS ONE 2026 Dhaka trafficking study (A2-S02 = index record of same paper)). Row kept; cite A2-S01 as canonical; not independent corroboration.
+AF-0241,A8-S09,duplicate_source,flagged,duplicate_of:A2-S27 (Harm Reduction J 10:14 relapse cohort). Row kept; cite A2-S27 as canonical; not independent corroboration.
+AF-0242,A5-S09,duplicate_source,flagged,duplicate_of:A2-S09 (Bangladesh J Psychiatry NIMH survey article (A1-S08 = full report of same survey; not independent)). Row kept; cite A2-S09 as canonical; not independent corroboration.
+AF-0243,A9-S06,duplicate_source,flagged,duplicate_of:A2-S09 (Bangladesh J Psychiatry NIMH survey article (A1-S08 = full report of same survey; not independent)). Row kept; cite A2-S09 as canonical; not independent corroboration.
+AF-0244,A6-S11,duplicate_source,flagged,duplicate_of:A5-S01 (Bangladesh Med J methamphetamine co-morbidities). Row kept; cite A5-S01 as canonical; not independent corroboration.
+AF-0245,A5-S28,duplicate_source,flagged,duplicate_of:A3-S15 (Social Science Review female drug users). Row kept; cite A3-S15 as canonical; not independent corroboration.
+AF-0246,A5-S15,duplicate_source,flagged,duplicate_of:A8-S25 (Dhaka Ahsania Mission/AMIC nationwide relapse study (A3-S04 = peer-reviewed version of same dataset)). Row kept; cite A8-S25 as canonical; not independent corroboration.
+AF-0247,A8-S23,duplicate_source,flagged,duplicate_of:A1-S17 (Daily Star 25 Jun 2025 international day). Row kept; cite A1-S17 as canonical; not independent corroboration.
+AF-0248,A9-S08,duplicate_source,flagged,duplicate_of:A1-S26 (Daily Star 2013 'alarmingly rising'). Row kept; cite A1-S26 as canonical; not independent corroboration.
+AF-0249,A6-S27,duplicate_source,flagged,duplicate_of:A5-S22 (Dhaka Tribune 'It turns people into animals'). Row kept; cite A5-S22 as canonical; not independent corroboration.
+AF-0250,A9-S09,duplicate_source,flagged,duplicate_of:A8-S24 (Amnesty 4 Nov 2019 (two URLs)). Row kept; cite A8-S24 as canonical; not independent corroboration.
+AF-0251,A9-S22,duplicate_source,flagged,duplicate_of:A8-S19 (Ajker Patrika stigma article). Row kept; cite A8-S19 as canonical; not independent corroboration.
+AF-0252,A8-S20,duplicate_source,flagged,duplicate_of:A6-S04 (Narcotics Control Act 2018 (bdlaws)). Row kept; cite A6-S04 as canonical; not independent corroboration.
+AF-0253,A8-S01,duplicate_source,flagged,duplicate_of:A1-S05 (BSS wire 'Govt expands rehab network' (Dhaka Tribune syndication)). Row kept; cite A1-S05 as canonical; not independent corroboration.
+AF-0254,A7-S02,duplicate_source,flagged,duplicate_of:A7-S01 (IJRSI 37-student study (publisher page and RePEc record of the same paper; intentional)). Row kept; cite A7-S01 as canonical; not independent corroboration.
+AF-0255,A7-S03,duplicate_source,flagged,duplicate_of:A7-S01 (IJRSI 37-student study (publisher page and RePEc record of the same paper; intentional)). Row kept; cite A7-S01 as canonical; not independent corroboration.
+AF-0256,A9-S12,privacy,corrected,"URL slug contained a person's name; URL withheld, publisher-level reference kept; title neutralised. Scan of all CSVs and reports found no other private, minor or victim names (named persons are public officials or cited authors)."
+AF-0257,ALL-FILES,privacy,pass,"Scanned all data/raw CSVs (non-author fields) and reports/agents/*.md for personal names/honorifics: only public officials (e.g., BMU chief investigator, DNC officials, ministers) and cited authors appear. Rehab-death and killing cases are unnamed; facilities unnamed."
+AF-0258,ALL-FILES,safety,pass,"Scanned for prices, spots, routes, channels, platform names: none actionable. Corridor-level mentions (Myanmar border/Teknaf/Naf River in A1-C054; Cox's Bazar in A4) match the protocol's allowed example. Study-site neighbourhoods (Kamrangirchar A3-S17; Pallabi A9-S17) are research sites, not markets. A6-S23 title mentions 'Telegram groups' generically; no handles. Betting platform names in A7-S01 not reproduced."
+AF-0259,A4-C028,safety,pass,Generic asset-concealment description attributed to investigators; not operational.
+AF-0260,A4-C018,safety,flagged,"Allegation against a named armed group (Arakan Army) from officials/anonymous sources; keep attributed as allegation, not fact."
+AF-0261,A1-S18,safety,pass,"Title gives an aggregate count (105 border points, 18 districts) without locations; acceptable."
+AF-0262,A1-S09,date,flagged,publication_date not ISO / uncertain: '2019 (report title year; PDF posted 2021-11)'
+AF-0263,A2-S09,date,flagged,publication_date not ISO / uncertain: '2020-06 (issue labelled June 2018)'
+AF-0264,A2-S10,date,flagged,publication_date not ISO / uncertain: '2014 (fact sheet; undated release)'
+AF-0265,A2-S13,date,flagged,publication_date not ISO / uncertain: '2024-10-01 (issue date per Europe PMC)'
+AF-0266,A2-S17,date,flagged,publication_date not ISO / uncertain: '2018-12 (online 2020-03-10)'
+AF-0267,A2-S18,date,flagged,publication_date not ISO / uncertain: '2014-02-17 (issue 2013)'
+AF-0268,A2-S19,date,flagged,publication_date not ISO / uncertain: '2014-09-08 (issue 2013)'
+AF-0269,A2-S22,date,flagged,publication_date not ISO / uncertain: 'c.2011-2012 (exact date not confirmed)'
+AF-0270,A3-S01,date,flagged,publication_date not ISO / uncertain: '2018 (issue); Crossref online 2020-03-10'
+AF-0271,A3-S03,date,flagged,publication_date not ISO / uncertain: '2015-07-06 (vol. dated 2014)'
+AF-0272,A3-S04,date,flagged,publication_date not ISO / uncertain: '2020-08-04 (online); 2022 (issue)'
+AF-0273,A3-S15,date,flagged,publication_date not ISO / uncertain: '2023-06 (issue); online 2023-10-11'
+AF-0274,A3-S16,date,flagged,publication_date not ISO / uncertain: '2024-10-20 (online); 2026 (issue)'
+AF-0275,A4-S14,date,flagged,publication_date not ISO / uncertain: '2016 (online 2015-11-19)'
+AF-0276,A5-S01,date,flagged,publication_date not ISO / uncertain: '2021-05 (issue date printed; online 2022-08-14)'
+AF-0277,A5-S03,date,flagged,publication_date not ISO / uncertain: '2020-04-01 (online); issue 2021'
+AF-0278,A5-S05,date,flagged,publication_date not ISO / uncertain: '2018 (vol. date); online 2020-03-10'
+AF-0279,A5-S06,date,flagged,publication_date not ISO / uncertain: '2013 (printed); online 2014-09-08'
+AF-0280,A5-S09,date,flagged,publication_date not ISO / uncertain: '2018-06 (printed); online 2020-06-01'
+AF-0281,A5-S14,date,flagged,publication_date not ISO / uncertain: '2012 (printed); online 2013-01-28'
+AF-0282,A5-S19,date,flagged,publication_date not ISO / uncertain: '2021-03-04 (updated 2021-03-05)'
+AF-0283,A5-S20,date,flagged,publication_date not ISO / uncertain: '2024-04-08 (v2; v1 2024-01-04)'
+AF-0284,A5-S26,date,flagged,publication_date not ISO / uncertain: '2013-02-19 (online)'
+AF-0285,A5-S28,date,flagged,publication_date not ISO / uncertain: '2023-06 (printed); online 2023-10-11'
+AF-0286,A5-S31,date,flagged,publication_date not ISO / uncertain: '2024-11-15 (online); issue 2025'
+AF-0287,A6-S02,date,flagged,publication_date not ISO / uncertain: '2025-11-28 (J-STAGE release; received 2022-12-07)'
+AF-0288,A6-S04,date,flagged,publication_date not ISO / uncertain: '2018-11-27 (enactment; consolidated text as amended to 2026)'
+AF-0289,A6-S19,date,flagged,publication_date not ISO / uncertain: 'c.1893-94 (inferred from internal dates)'
+AF-0290,A6-S20,date,flagged,publication_date not ISO / uncertain: 'accessed 2026-12-07 (living page)'
+AF-0291,A6-S24,date,flagged,publication_date not ISO / uncertain: '2026-11-17 (as displayed; year possibly mis-rendered)'
+AF-0292,A6-S25,date,flagged,publication_date not ISO / uncertain: '2026-04-20 (online)'
+AF-0293,A7-S15,date,flagged,publication_date not ISO / uncertain: '2026 (exact date not captured)'
+AF-0294,A7-S17,date,flagged,publication_date not ISO / uncertain: '2025-10 (month per search result)'
+AF-0295,A7-S21,date,flagged,publication_date not ISO / uncertain: '2025-2026 (date not verified)'
+AF-0296,A8-S02,date,flagged,publication_date not ISO / uncertain: '2026-08-27 (as shown on ANN page; unverified against Daily Star original)'
+AF-0297,A8-S16,date,flagged,publication_date not ISO / uncertain: 'undated in extracted text (c.2023-2025; economic base year 2021)'
+AF-0298,A8-S20,date,flagged,publication_date not ISO / uncertain: '2018 (as amended; amendments 2020 and 2026 exist)'
+AF-0299,A8-S27,date,flagged,publication_date not ISO / uncertain: '2026-02 (per search result)'
+AF-0300,A8-S28,date,flagged,publication_date not ISO / uncertain: '2026-11 (per search result)'
+AF-0301,A9-S23,date,flagged,publication_date not ISO / uncertain: 'not verified'
+AF-0302,A9-S06,date,flagged,"metadata gives 2018 and 2020 for the NIMH article; A2-S09 gives 2020-06, A5-S09 2018-06 - same article, inconsistent dates."
+AF-0303,A1-S08,date,pass,"NIMH substance-use report: publication 2021, data Sep 2017-Jul 2018 kept separate."
