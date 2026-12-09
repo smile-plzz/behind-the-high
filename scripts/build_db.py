@@ -147,6 +147,16 @@ def main():
         con.execute(f"INSERT INTO claims ({','.join(CLM_COLS)}) VALUES ({','.join('?'*len(CLM_COLS))})",
                     [c[k] for k in CLM_COLS])
     audit_summary = load_audit(con, set(seen_src))
+    hyp_path = os.path.join(ROOT, "data", "hypotheses.csv")
+    n_hyp = 0
+    if os.path.exists(hyp_path):
+        with open(hyp_path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                con.execute("INSERT OR REPLACE INTO hypotheses VALUES (?,?,?,?,?)",
+                            [(r.get(k) or "").strip() for k in
+                             ("hypothesis_id", "statement", "priority", "verdict", "confidence")])
+                n_hyp += 1
+    audit_summary["hypotheses"] = n_hyp
     con.commit()
 
     by_agent = {}
@@ -179,6 +189,7 @@ def main():
     out += ["", "## A10 audit tables", "",
             f"- Contradictions loaded: {audit_summary['contradictions']}",
             f"- Audit findings loaded: {audit_summary['audit_findings']}",
+            f"- Hypotheses loaded: {audit_summary.get('hypotheses', 0)}",
             f"- Sources with audit_status set: {audit_summary['sources_audited']}",
             f"- Audit file problems: {len(audit_summary['problems'])}"
             + (f" — {', '.join(audit_summary['problems'][:20])}" if audit_summary['problems'] else "")]

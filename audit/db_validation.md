@@ -33,5 +33,6 @@ Claim status: corroborated=68, disputed=20, preliminary=269, rejected=1, unsuppo
 
 - Contradictions loaded: 58
 - Audit findings loaded: 303
+- Hypotheses loaded: 8
 - Sources with audit_status set: 110
 - Audit file problems: 0

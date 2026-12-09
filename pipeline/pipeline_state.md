@@ -11,16 +11,16 @@ Project: Behind the High · Orchestrator: academic-pipeline v3.19.0 · Started: 
 ## Stage status
 | Stage | Name | Status | Deliverables |
 |---|---|---|---|
-| 1 | RESEARCH (A1–A9 agents + A10 audit + synthesis) | in_progress | reports/agents/A*.md, data/raw/A*_*.csv |
-| 2 | WRITE | pending | reports/01_main_report.md |
-| 2.5 | INTEGRITY (pre-review) | pending | audit/integrity_stage2_5.md |
-| 3 | REVIEW | pending | reports/review/ |
-| 4 | REVISE | pending | |
-| 3' | RE-REVIEW | pending | |
-| 4' | RE-REVISE | pending | |
-| 4.5 | FINAL INTEGRITY | pending | |
-| 5 | FINALIZE | pending | |
-| 6 | PROCESS SUMMARY | pending | |
+| 1 | RESEARCH (A1–A9 agents + A10 audit + synthesis) | done 2026-12-09 | reports/agents/A*.md, audit/A10_evidence_audit.md, reports/02_evidence_matrix.md, reports/05_hypothesis_register.md |
+| 2 | WRITE | done 2026-12-09 | reports/01_main_report.md (+ 00, 03, 04, 06) |
+| 2.5 | INTEGRITY (pre-review) | pass | audit/integrity_stage2_5.md, audit/integrity_check.md |
+| 3 | REVIEW | done (minor revision) | reports/review/review_round1.md |
+| 4 | REVISE | done (6 changes) | reports/_parts/ |
+| 3' | RE-REVIEW | accept | reports/review/re_review_round2.md |
+| 4' | RE-REVISE | not required | |
+| 4.5 | FINAL INTEGRITY | pass | audit/integrity_stage2_5.md |
+| 5 | FINALIZE | done | reports/final/ (DOCX, TEX, HTML, PDF), data/evidence_database.xlsx |
+| 6 | PROCESS SUMMARY | done | reports/07_process_summary.md |
 
 ## Stage 1 sub-tasks
 | Task | Status |
@@ -48,8 +48,8 @@ A10 carry-forward flags (A2): PLOS ONE read in full by A2 but A4 said tables wer
 A10 carry-forward flags (A6): 3.58% = derived (6.08m/169.83m), consistent with A1 — never cite as published; "2 kg = death" claim rejected (repealed 1990 Act, A6-C025) — check other agents/press repeat it; yaba 5 g vs 25 g threshold conflict (A6-C022); 1989 sales ban secondary-only (A6-C004); A6-S25 inaccessible; psychosis evidence NON-BANGLADESHI only.
 
 A10 carry-forward flags (A5): "30% meth / 60-70% caffeine" traces to Thai qualitative study, not lab (A5-C001/C002); top treatment drug yaba vs cannabis (A5 vs A1-C063); three incompatible women's-yaba figures in one article (A5-C046); student study arithmetic error (A5-C032); 18 A5 sources abstract-only (BanglaJOL/PMC 403) — check status not stronger than access permits.
-| A10 Evidence audit | running (merged DB pre-audit: 229 sources / 459 claims; A=14 B=62 C=141 D=12; verified 113, corroborated 102, preliminary 204, disputed 17, unsupported 22, rejected 1) |
-| Synthesis + hypothesis register H1–H8 | pending |
+| A10 Evidence audit | done (report audit/A10_evidence_audit.md; post-audit: verified 79, corroborated 68, preliminary 269, disputed 20, unsupported 22, rejected 1; pre-audit: 229 sources / 459 claims; A=14 B=62 C=141 D=12; verified 113, corroborated 102, preliminary 204, disputed 17, unsupported 22, rejected 1) |
+| Synthesis + hypothesis register H1–H8 | done (reports/02_evidence_matrix.md, reports/05_hypothesis_register.md, data/hypotheses.csv) |
 
 ## Round-trip counter
 0
